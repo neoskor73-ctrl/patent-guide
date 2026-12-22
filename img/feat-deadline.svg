@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="">
+  <!-- 달력과 방패: 공개와 기한을 지킨다 -->
+  <rect width="320" height="180" rx="14" fill="#e4edf8"/>
+  <path d="M0 132c50-18 100-20 160-6s110 10 160-10v64H0z" fill="#cfdef2"/>
+  <g transform="translate(58 34)">
+    <rect x="5" y="7" width="124" height="112" rx="12" fill="#12284a" opacity=".14"/>
+    <rect width="124" height="112" rx="12" fill="#fff"/>
+    <rect width="124" height="30" rx="12" fill="#1d4f91"/><rect y="18" width="124" height="12" fill="#1d4f91"/>
+    <rect x="28" y="-7" width="8" height="18" rx="4" fill="#12284a"/><rect x="88" y="-7" width="8" height="18" rx="4" fill="#12284a"/>
+    <g fill="#c9d6e8">
+      <rect x="14" y="42" width="18" height="14" rx="3"/><rect x="40" y="42" width="18" height="14" rx="3"/><rect x="66" y="42" width="18" height="14" rx="3"/><rect x="92" y="42" width="18" height="14" rx="3"/>
+      <rect x="14" y="64" width="18" height="14" rx="3"/><rect x="40" y="64" width="18" height="14" rx="3"/><rect x="66" y="64" width="18" height="14" rx="3"/>
+      <rect x="14" y="86" width="18" height="14" rx="3"/><rect x="40" y="86" width="18" height="14" rx="3"/><rect x="92" y="86" width="18" height="14" rx="3"/>
+    </g>
+    <rect x="90" y="62" width="22" height="18" rx="4" fill="#c8432f"/>
+    <rect x="64" y="84" width="22" height="18" rx="4" fill="#d9a441"/>
+  </g>
+  <g transform="translate(198 52)">
+    <path d="M38 0l38 13v31c0 26-16 44-38 54C16 88 0 70 0 44V13z" fill="#12284a"/>
+    <path d="M38 9l29 10v25c0 21-12 35-29 43-17-8-29-22-29-43V19z" fill="#1d4f91"/>
+    <path d="M22 47l12 13 23-27" fill="none" stroke="#f6d27a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

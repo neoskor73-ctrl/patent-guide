@@ -1,0 +1,33 @@
+/* 낸 돈 기록 */
+.pay-form { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pay-sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+.pay-stat { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px; }
+.pay-stat span { display: block; font-size: 13px; color: var(--mute); }
+.pay-stat b { display: block; font-size: 20px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.pay-stat:first-child { background: var(--accent); color: #fff; }
+.pay-stat:first-child span { color: rgba(255, 255, 255, .8); }
+.pay-add { border: 1px solid var(--accent); background: var(--accent); color: #fff; padding: 8px 18px; border-radius: 10px; font-size: 15px; font-weight: 700; }
+.pay-add:hover { filter: brightness(1.08); }
+.pay-table td, .pay-table th { text-align: left; }
+.pay-table td.num, .pay-table th:nth-child(3) { text-align: right; }
+.pay-table td:nth-child(4), .pay-table th:nth-child(4) { padding-left: 18px; }
+.pay-table td.num, #payCompare td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pay-table td:last-child { width: 1%; white-space: nowrap; }
+.pay-table td:nth-child(4) { color: var(--mute); font-size: 14px; overflow-wrap: anywhere; }
+.pay-diff { color: var(--warn); font-weight: 700; }
+.pay-by:empty, #payAll:empty { display: none; }
+.pay-by { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; }
+.pay-by h3, #payAll h3 { margin-top: 0; }
+.pay-row { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.pay-row span { color: var(--mute); min-width: 0; overflow-wrap: anywhere; }
+.pay-total { border-top: 2px solid var(--ink); }
+.pay-total span { color: var(--ink); font-weight: 700; }
+@media (max-width: 760px) {
+  .pay-form { grid-template-columns: 1fr 1fr; }
+  .pay-sum { grid-template-columns: 1fr; }
+  .pay-by { grid-template-columns: 1fr; }
+  .pay-table th:nth-child(4), .pay-table td:nth-child(4) { display: none; }
+}
+
+/* 여러 화면 공통: 안내 글이 붙은 칸과 나란한 칸의 입력 상자 줄을 맞춘다 */
+.form { align-items: end; }

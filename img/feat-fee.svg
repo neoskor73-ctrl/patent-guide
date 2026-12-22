@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="">
+  <!-- 영수증과 동전, 깎아 주는 표시: 비용과 감면 -->
+  <rect width="320" height="180" rx="14" fill="#fbf1dc"/>
+  <path d="M0 136c70-16 130-18 190-4s90 6 130-10v58H0z" fill="#f3e2bd"/>
+  <g transform="translate(64 24)">
+    <path d="M6 8h112v134l-14-9-14 9-14-9-14 9-14-9-14 9-14-9-14 9z" fill="#12284a" opacity=".12"/>
+    <path d="M0 0h112v134l-14-9-14 9-14-9-14 9-14-9-14 9-14-9-14 9z" fill="#fff"/>
+    <rect x="14" y="16" width="56" height="7" rx="3.5" fill="#1d4f91"/>
+    <g fill="#c9d6e8">
+      <rect x="14" y="38" width="50" height="5" rx="2.5"/><rect x="78" y="38" width="20" height="5" rx="2.5"/>
+      <rect x="14" y="54" width="42" height="5" rx="2.5"/><rect x="74" y="54" width="24" height="5" rx="2.5"/>
+      <rect x="14" y="70" width="56" height="5" rx="2.5"/><rect x="80" y="70" width="18" height="5" rx="2.5"/>
+    </g>
+    <path d="M14 88h84" stroke="#9db3d1" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="14" y="98" width="36" height="8" rx="4" fill="#12284a"/>
+    <rect x="62" y="98" width="36" height="8" rx="4" fill="#3f9457"/>
+  </g>
+  <!-- 깎아 주는 표시 -->
+  <g transform="translate(232 62)">
+    <circle r="34" fill="#c8432f"/>
+    <circle cx="-11" cy="-10" r="6.5" fill="none" stroke="#fff" stroke-width="4.5"/>
+    <circle cx="11" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="4.5"/>
+    <path d="M13-15l-26 30" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- 동전 -->
+  <g transform="translate(206 122)">
+    <ellipse cx="0" cy="24" rx="30" ry="9" fill="#b8892b"/><rect x="-30" y="14" width="60" height="10" fill="#b8892b"/>
+    <ellipse cx="0" cy="14" rx="30" ry="9" fill="#d9a441"/><rect x="-30" y="4" width="60" height="10" fill="#c99a37"/>
+    <ellipse cx="0" cy="4" rx="30" ry="9" fill="#f6d27a"/>
+    <ellipse cx="0" cy="4" rx="19" ry="5" fill="none" stroke="#b8892b" stroke-width="2"/>
+  </g>
+  <g transform="translate(266 132)">
+    <ellipse cx="0" cy="14" rx="22" ry="7" fill="#b8892b"/><rect x="-22" y="6" width="44" height="8" fill="#b8892b"/>
+    <ellipse cx="0" cy="6" rx="22" ry="7" fill="#f6d27a"/>
+  </g>
+</svg>

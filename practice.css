@@ -1,0 +1,149 @@
+/* 실제 발명 기록 화면과 구분하는 모의 출원 전용 스타일 */
+#simulate {max-width:1130px;padding-top:34px}
+.sim-top,.sim-top>div,.practice-title,.sim-actions,.sim-steps button,.bill-row,.result-line li,.finish-links {display:flex;align-items:center}
+.sim-top,.practice-title,.sim-actions,.bill-row {justify-content:space-between;gap:12px}
+.sim-top>div {gap:11px;flex-wrap:wrap}
+.sim-top h1 {font-size:32px;line-height:1.4;margin:0;letter-spacing:-.055em}
+.practice-label {color:#1652c1;background:#e4eeff;border-radius:7px;font-weight:700;font-size:14px;padding:3px 10px}
+.sim-intro {margin:8px 0 25px;color:var(--mute);font-size:15px}
+.sim-steps {display:grid;grid-template-columns:repeat(6,1fr);list-style:none;margin:0 0 22px;padding:15px 12px;border:1px solid var(--line);border-radius:15px;background:white}
+.sim-steps li {position:relative}
+.sim-steps li:not(:last-child):after {content:"";position:absolute;top:calc(50% - 4px);right:3px;border:solid #b2bed0;border-width:1.7px 1.7px 0 0;width:7px;height:7px;transform:rotate(45deg)}
+.sim-steps button {width:100%;border:0;color:#65758b;background:none;justify-content:center;gap:9px;line-height:1.5;font-size:15px;font-weight:650;padding:5px}
+.sim-steps button span {border-radius:50%;width:28px;height:28px;display:grid;place-items:center;background:#f0f3f8;font-size:14px;font-family:Arial,sans-serif}
+.sim-steps button:hover,.sim-steps button[aria-current],.sim-steps .passed {color:var(--accent)}
+.sim-steps .passed span {background:#e8f0ff}
+.sim-steps [aria-current] span {color:white;background:var(--accent)}
+.sim-layout {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(308px,1fr);gap:22px;align-items:start}
+.sim-layout .card {padding:28px;margin:0;min-width:0}
+.practice-title {margin-bottom:15px}
+.practice-title h2 {outline:none;margin:3px 0 0;font-size:25px;line-height:1.35}
+.phase-label {font:700 13px/1.3 Arial,sans-serif;color:var(--accent);letter-spacing:.06em}
+.practice-title .figure {width:76px;flex-shrink:0}
+#practiceForm>p:not(.small):not(.case-title) {font-size:16px;color:#41536a;margin-bottom:15px}
+#practiceForm .case-title {font-size:17px;font-weight:700;color:#29508b;overflow-wrap:anywhere;margin-bottom:14px}
+#practiceForm .sim-form {grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px}
+.sim-form .span-all {grid-column:1 / -1}
+#practiceForm input:not([type=checkbox]),#practiceForm select {font-size:15px;padding:9px 12px;height:46px;border-radius:9px;margin-top:6px;line-height:1.5}
+#practiceForm input::placeholder {color:#8996aa}
+#practiceForm input:focus,#practiceForm select:focus {border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);outline:none}
+#practiceForm .small,.bill .small,.basis p {font-size:14px;color:#62718a;line-height:1.6;margin:9px 0 0}
+#practiceForm .check {font-size:15px;font-weight:550;align-items:center}
+#practiceForm input[type=checkbox] {width:19px;height:19px;flex-shrink:0;margin:0}
+.sim-actions {border-top:1px solid var(--line);padding-top:20px;margin-top:25px}
+.sim-actions button {height:48px;border-radius:10px;font-size:16px;line-height:1.3}
+.sim-actions .ghost {padding:0 20px;font-size:15px}
+.sim-actions .cta {gap:10px;box-shadow:none;padding:0 20px}
+.sim-actions .cta .ui-icon {width:18px}
+.sim-layout .bill {position:sticky;top:96px;padding:26px}
+.bill-total small {font-size:16px;font-weight:700}
+.bill-total strong {display:block;font-size:clamp(26px,2.5vw,34px);font-weight:780;color:var(--accent);letter-spacing:-.045em;line-height:1.35;margin-top:4px;font-variant-numeric:tabular-nums}
+.bill-caption {font-size:14px;color:var(--mute);margin-top:7px}
+.split-bar {display:flex;overflow:hidden;border-radius:8px;height:9px;margin:19px 0 13px;gap:2px}
+.split-bar i,.bill-rows span:before {background:#8bc4ff}
+.split-bar i:nth-child(2),.bill-rows .bill-row:nth-child(2) span:before {background:#2365f0}
+.split-bar i:last-child,.bill-rows .bill-row:last-child span:before {background:#2bb8a0}
+.bill-rows span:before {content:"";display:inline-block;width:9px;height:9px;margin-right:8px;border-radius:3px}
+.bill-row {padding:5px 0;font-size:15px;line-height:1.55;font-variant-numeric:tabular-nums}
+.bill-row span {color:var(--mute)}
+.bill-row strong {font-weight:650;white-space:nowrap}
+.savings,.bill-schedule {border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.savings .bill-row,.bill-schedule .bill-row {font-size:14px;padding:3px 0}
+.savings .bill-row:not(:first-child) strong {color:#087966}
+.bill-schedule h3 {font-size:16px}
+.bill-schedule .ui-icon {color:var(--accent)}
+.bill .text-btn {margin-top:16px;color:var(--accent)}
+.basis {margin-top:20px;font-size:15px;color:var(--mute)}
+.basis summary {width:fit-content}
+.basis a {display:inline-block;margin:12px 15px 0 0}
+.sim-message {border-radius:10px;margin:12px 0;padding:12px 15px;background:#eaf4ff;color:#154685;font-size:15px}
+.practice-tasks>div {position:relative;padding:14px 0;border-top:1px solid var(--line)}
+.practice-tasks label {display:flex;gap:10px;align-items:center;cursor:pointer}
+.practice-tasks p,.review-body p {color:var(--mute);font-size:15px}
+.practice-tasks p {margin:5px 0 0 29px}
+.practice-tasks button,.finish-links button {border:none;background:none;padding:0;color:var(--accent);font-size:14px;font-weight:650}
+.practice-tasks button {margin:6px 0 0 29px}
+.practice-tasks svg,.finish-links svg {width:14px}
+.receipt,.review-body {background:#f5f8fd;padding:19px 21px;border-radius:13px;margin:20px 0}
+.receipt .bill-row:last-child {border-top:1px dashed #b8c6dd;margin-top:8px;padding-top:13px}
+.receipt .bill-row:last-child strong {font-size:21px;color:var(--accent)}
+.review-options {display:flex;gap:7px;background:#f1f4f9;padding:5px;border-radius:12px}
+.review-options button {border:0;border-radius:9px;padding:9px 4px;font-size:15px;font-weight:600;flex:1;background:none;color:var(--mute)}
+.review-options button[aria-pressed=true] {color:var(--accent);background:white;box-shadow:0 2px 6px #35475f1c}
+.review-body label {font-size:15px;font-weight:600;display:block;margin-top:13px}
+.card .result-line {list-style:none;padding:0 0 0 5px;margin:23px 0 12px}
+.result-line li {position:relative;gap:13px;padding:0 0 21px 23px;font-size:15px;border-left:2px solid #ccdff9}
+.result-line li:last-child {border-left-color:transparent;padding-bottom:0}
+.result-line li:before {content:"";position:absolute;width:10px;height:10px;background:var(--accent);border:3px solid #e3efff;border-radius:50%;top:5px;left:-9px}
+.result-line li:last-child:before {background:white;border-color:#9dbefb}
+.result-line time {color:var(--mute);font-variant-numeric:tabular-nums}
+.result-line li span {margin-left:auto}
+.finish-links {gap:18px;margin:17px 0 0}
+@media(max-width:920px){
+  #simulate {padding-top:21px}
+  .sim-layout {gap:15px;grid-template-columns:minmax(0,1.55fr) minmax(265px,1fr)}
+  .sim-layout .card {padding:20px}
+  .sim-steps button {flex-direction:column;font-size:14px;gap:4px}
+  .result-line li {flex-wrap:wrap;gap:2px 10px}
+  .result-line li time {flex-basis:100%;font-size:13px}
+  .sim-actions button,.sim-actions .ghost {font-size:14px;padding:0 12px}
+}
+@media(max-width:760px){
+  .sim-top h1 {font-size:26px}
+  .sim-top .ghost {font-size:14px;padding:6px 11px}
+  .sim-intro {margin:9px 0 17px;font-size:14px}
+  .sim-layout {display:flex;flex-direction:column;align-items:stretch}
+  .sim-layout .bill {position:static}
+  .sim-steps {padding:10px 3px;margin-bottom:15px;grid-template-columns:repeat(3,1fr);gap:5px 0}
+  .sim-steps button {flex-direction:row;font-size:13px;gap:6px}
+  .sim-steps button span {height:22px;width:22px;font-size:12px}
+  .sim-steps li:nth-child(3):after {display:none}
+  .sim-steps li:not(:last-child):after {width:5px;height:5px}
+  .practice-title h2 {font-size:21px}
+  .practice-title .figure {width:60px}
+  .review-options button {font-size:13px}
+  .sim-actions .cta {padding:0 13px;white-space:normal;font-size:14px}
+  .sim-actions .ghost {flex-shrink:0}
+  .receipt,.review-body {padding:15px}
+  .bill-row {font-size:14px}
+}
+@media(max-width:520px){
+  .sim-layout .card {padding:17px}
+  #practiceForm .sim-form {gap:12px}
+  .sim-form label:nth-child(2),.sim-form label:nth-child(4) {grid-column:1}
+  .sim-form label:nth-child(5),.sim-form label:nth-child(3) {grid-column:1/-1}
+  .sim-form label:nth-child(4) {grid-column:2;grid-row:2}
+  #practiceForm input:not([type=checkbox]),#practiceForm select {font-size:16px}
+  .result-line li {display:grid}
+  .result-line li span {margin:0;color:#435675}
+  .review-options {gap:2px}
+  .sim-actions {gap:8px}
+  .sim-actions .cta .ui-icon {display:none}
+  .sim-steps button {font-size:12px;gap:4px}
+  .sim-steps li:not(:last-child):after {display:none}
+}
+@media print {
+  @page {size:A4;margin:16mm}
+  body:has(#simulate.on) {background:white}
+  body:has(#simulate.on) :is(.top,.foot,.sim-actions,.sim-steps,.sim-top button,.finish-links,.bill button,.basis,.figure,#saveProblem) {display:none!important}
+  #simulate.on {padding:0;max-width:none;min-height:0;font-size:14px}
+  #simulate.on .sim-message {padding:6px 10px;margin:8px 0;font-size:13px}
+  #simulate.on .bill {display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+  #simulate.on .bill-total,#simulate.on .bill-caption,#simulate.on .split-bar,#simulate.on .bill .small {grid-column:1/-1}
+  #simulate.on .savings,#simulate.on .bill-schedule {margin:0;padding-top:7px}
+  #simulate.on .bill-rows {grid-row:span 2}
+  #simulate.on .bill-rows .bill-row {padding:6px 0}
+  #simulate.on .result-line li {display:flex;gap:10px;flex-wrap:nowrap;font-size:14px}
+  #simulate.on .result-line time {flex-basis:auto}
+  #simulate.on .split-bar {margin:8px 0;height:5px;background:#e6edfa}
+  #simulate.on .result-line {margin:12px 0}
+  #simulate.on .small {font-size:12px}
+  .sim-layout {display:block}
+  .sim-layout .bill {position:static;margin-top:18px}
+  .sim-layout .card {padding:16px;break-inside:avoid}
+  .result-line li {padding-bottom:8px}
+  .bill-total strong {font-size:25px}
+  .bill-row {padding:2px 0}
+  .sim-intro {margin:6px 0 14px}
+  .practice-title h2 {font-size:21px}
+}

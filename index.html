@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>혼자 특허 길잡이</title>
+<link rel="icon" href="img/patent-mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1d5be6">
+<meta name="description" content="국내 셀프 특허 출원을 연습하고 청구항에 따른 비용과 등록료 납부 일정을 확인하세요.">
+<!-- 카카오톡·문자 등으로 링크를 보낼 때 나오는 미리보기. 주소를 바꾸면 og:url·og:image도 함께 바꾼다. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="혼자 특허 길잡이">
+<meta property="og:title" content="혼자 특허 길잡이 — 변리사 없이 직접 하는 특허 출원">
+<meta property="og:description" content="공개 확인, 비용 계산, 명세서 쓰기와 점검, 기한 달력, 등록료 관리까지. 초보 발명가를 위한 무료 안내입니다.">
+<meta property="og:url" content="https://neoskor73-ctrl.github.io/patent-guide/">
+<meta property="og:image" content="https://neoskor73-ctrl.github.io/patent-guide/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="혼자 특허 길잡이: 변리사 없이 직접 출원하는 초보 발명가를 위한 안내">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="practice.css">
+<link rel="stylesheet" href="patent-search.css">
+<link rel="stylesheet" href="global-guide.css">
+<link rel="stylesheet" href="review.css">
+<link rel="stylesheet" href="progress.css">
+<link rel="stylesheet" href="money.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M10 3L12.3 9.7 19 12l-6.7 2.3L10 21l-2.3-6.7L1 12l6.7-2.3ZM19 2v6m-3-3h6M20 16v5m-2.5-2.5h5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8a1 1 0 0 1 1.5-.85l11 7.2a1 1 0 0 1 0 1.7l-11 7.2a1 1 0 0 1-1.5-.85Z"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l2.6 3H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm0 3h18"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18.4 10a6.4 6.4 0 1 0-12.8 0c0 4-2.1 4.8-2.1 6.6 0 .5.4.9.9.9h15.2c.5 0 .9-.4.9-.9 0-1.8-2.1-2.6-2.1-6.6ZM10 20.5a2.6 2.6 0 0 0 4 0M12 2v1"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6h8M8 10h.2m3.8 0h.2m3.8 0h.2M8 14h.2m3.8 0h.2m3.8 0v4M8 18h.2m3.8 0h.2"/></symbol>
+  <symbol id="i-write" viewBox="0 0 24 24"><path d="M13 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-8M17 3l4 4M9 12l9-9a2 2 0 0 1 3 3l-9 9-4 1Z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h3m2 3h3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.4" ry="9.6"/><path d="M2.4 12h19.2"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5.3-3.5 8.4-8 11-4.5-2.6-8-5.7-8-11V5Z"/><path d="m8.5 11.5 2.4 2.4 4.6-4.6"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.3 10.8 7.4-4.4m-7.4 6.8 7.4 4.4"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9m-1-8H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></symbol></defs>
+</svg>
+<header class="top">
+  <div class="topbar">
+    <button class="brand" data-goto="home" aria-label="혼자 특허 길잡이 첫 화면">
+      <img src="img/patent-mark.svg" alt="" width="34" height="34">
+      <span>혼자 특허 길잡이</span>
+    </button>
+    <nav class="nav" id="tabs" aria-label="화면 고르기">
+      <button class="nav-home" data-tab="home">홈</button>
+      <button data-tab="review">AI 분석</button>
+      <button data-tab="search">특허 검색</button>
+      <button data-tab="simulate">모의 출원</button>
+      <button data-tab="global">해외 출원</button>
+      <div class="grp">
+        <button class="grp-btn" aria-expanded="false">출원 준비</button>
+        <div class="drop">
+          <button data-tab="disclose">공개 확인</button>
+          <button data-tab="diag">자가 진단</button>
+          <button data-tab="fee">비용 계산기</button>
+          <button data-tab="prep">준비 점검표</button>
+        </div>
+      </div>
+      <div class="grp">
+        <button class="grp-btn" aria-expanded="false">명세서</button>
+        <div class="drop">
+          <button data-goto="review" data-review-tab="docs">발명 자료함</button>
+          <button data-goto="review" data-review-tab="history">분석·수정 고친 기록</button>
+          <button data-tab="write">명세서 쓰기</button>
+          <button data-tab="check">점검</button>
+          <button data-tab="submit">내보내기·제출</button>
+          <button data-tab="notes">발명 기록</button>
+        </div>
+      </div>
+      <div class="grp">
+        <button class="grp-btn" aria-expanded="false">출원 후 관리</button>
+        <div class="drop">
+          <button data-tab="cal">기한 달력</button>
+          <button data-tab="reply">통지서 대응</button>
+          <button data-tab="keep">등록 뒤 관리</button>
+          <button data-tab="money">낸 돈 기록</button>
+        </div>
+      </div>
+      <div class="grp">
+        <button class="grp-btn" aria-expanded="false">도움·소식</button>
+        <div class="drop">
+          <button data-tab="news">소식·알림</button>
+          <button data-tab="support">지원 찾기</button>
+          <button data-tab="pro">전문가 찾기</button>
+          <button data-tab="links">관련 사이트·앱</button>
+          <button data-tab="me">내 정보·목록</button>
+        </div>
+      </div>
+    </nav>
+    <div class="util">
+      <label class="casepick"><svg class="ui-icon" aria-hidden="true"><use href="#i-folder"/></svg>
+        <select id="caseSel" aria-label="현재 발명 선택"></select>
+      </label>
+      <button class="share-btn" id="shareBtn" aria-label="이 앱 주소 공유하기 (카카오톡 등)" title="공유하기"><svg class="ui-icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+      <button class="bell" data-goto="news" aria-label="소식·알림"><svg class="ui-icon" aria-hidden="true"><use href="#i-bell"/></svg><i id="bellN" hidden></i></button>
+      <button class="me-btn" data-goto="me" aria-label="내 정보·목록"><svg class="ui-icon" aria-hidden="true"><use href="#i-user"/></svg></button>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false" aria-controls="tabs"><svg class="ui-icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div class="crumb" id="crumb" hidden></div>
+</header>
+<div id="saveProblem" role="alert" hidden>
+  브라우저에 기록을 저장하지 못했습니다. 창을 닫기 전에 현재 기록을 파일로 저장하세요.
+  <button id="saveRescue">현재 기록 내려받기</button>
+</div>
+<main>
+<section id="home" class="page">
+  <div class="hero">
+    <div class="hero-in">
+      <img class="hero-img" src="img/optics.jpg" alt="광학 렌즈의 유리와 조리개, 정밀 금속 링을 펼쳐 보인 발명 예시" width="1400" height="700" fetchpriority="high">
+      <div class="hero-text">
+        <p class="eyebrow"><span></span>셀프 특허 출원 가이드</p>
+        <h1>아이디어부터<br><em>특허 등록</em>까지</h1>
+        <p class="lead">한 문장으로 발명을 설명하면 보완할 점을 제안합니다.<br class="wide-br"> 출원 절차와 예상 비용도 미리 확인하세요.</p>
+        <div class="hero-btns">
+          <button class="cta" data-goto="review"><svg class="ui-icon" aria-hidden="true"><use href="#i-star"/></svg>내 발명 분석하기</button>
+          <button class="cta line" data-practice="example"><svg class="ui-icon" aria-hidden="true"><use href="#i-play"/></svg>모의 출원 체험</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="finder-band">
+    <div class="wide-body finder-strip">
+      <h2>국내외 특허 검색</h2>
+      <form id="homeFind" class="finder-quick">
+        <select aria-label="공보 발행국" id="homeOffice"></select>
+        <input type="search" aria-label="특허 검색어" autocomplete="off" maxlength="150" id="homeQuery" placeholder="키워드 또는 문헌번호">
+        <button type="submit" aria-label="특허 검색"><svg class="ui-icon" aria-hidden="true"><use href="#i-search"/></svg><span>검색</span></button>
+      </form>
+      <button class="text-btn" data-goto="global"><svg class="ui-icon" aria-hidden="true"><use href="#i-globe"/></svg>해외 출원 가이드 <svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+    </div>
+  </div>
+  <div class="guide-block">
+    <div class="wide-body">
+      <div class="section-head">
+        <h2>한눈에 보는 특허 등록 절차 <small class="section-sub">그림을 누르면 모의 출원 예시를 봅니다</small></h2>
+        <button data-goto="fee" class="text-btn"><svg class="ui-icon" aria-hidden="true"><use href="#i-calc"/></svg>비용 계산기 <svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+      <ol class="journey">
+        <li><button data-practice="0" aria-label="1단계 기본 정보 예시 보기">
+          <span class="figure art-0" aria-hidden="true"></span>
+          <b><span>01</span>기본 정보</b>
+          <small>발명과 출원인 입력</small>
+        </button></li>
+        <li><button data-practice="1" aria-label="2단계 서류 준비 예시 보기">
+          <span class="figure art-1" aria-hidden="true"></span>
+          <b><span>02</span>서류 준비</b>
+          <small>선행기술 조사·명세서</small>
+        </button></li>
+        <li><button data-practice="2" aria-label="3단계 전자출원 예시 보기">
+          <span class="figure art-2" aria-hidden="true"></span>
+          <b><span>03</span>전자출원</b>
+          <small>접수와 수수료 납부</small>
+        </button></li>
+        <li><button data-practice="3" aria-label="4단계 심사·결정 예시 보기">
+          <span class="figure art-3" aria-hidden="true"></span>
+          <b><span>04</span>심사·결정</b>
+          <small>심사 결과 확인</small>
+        </button></li>
+        <li><button data-practice="4" aria-label="5단계 등록료 납부 예시 보기">
+          <span class="figure art-4" aria-hidden="true"></span>
+          <b><span>05</span>등록료 납부</b>
+          <small>최초 3년분 납부</small>
+        </button></li>
+        <li><button data-practice="5" aria-label="6단계 설정등록 예시 보기">
+          <span class="figure art-5" aria-hidden="true"></span>
+          <b><span>06</span>설정등록</b>
+          <small>등록 확인과 연차료</small>
+        </button></li>
+      </ol>
+    </div>
+  </div>
+  <div class="workbench wide-body">
+    <div class="section-head">
+      <h2>자주 쓰는 도구</h2>
+      <button class="text-btn" data-goto="links">관련 사이트·앱 <svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+    </div>
+    <div class="tools-grid">
+      <button data-goto="disclose"><span><svg class="ui-icon" aria-hidden="true"><use href="#i-shield"/></svg></span><div><b>공개 이력 확인</b><small>출원 전 공개 위험 점검</small></div><svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button data-goto="write"><span><svg class="ui-icon" aria-hidden="true"><use href="#i-write"/></svg></span><div><b>명세서 작성</b><small>항목별로 작성하고 점검</small></div><svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button data-goto="cal"><span><svg class="ui-icon" aria-hidden="true"><use href="#i-cal"/></svg></span><div><b>기한 달력</b><small>납부와 제출 기한 관리</small></div><svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button data-goto="keep"><span><svg class="ui-icon" aria-hidden="true"><use href="#i-folder"/></svg></span><div><b>등록 뒤 관리</b><small>해마다 내는 등록료 일정</small></div><svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+    </div>
+    <div class="card track-card" id="homeTrack"></div>
+    <div class="home-grid">
+      <div>
+        <div class="card" id="homeNext"></div>
+        <div class="card" id="homeOthers" hidden></div>
+      </div>
+      <div class="card" id="homeNews"></div>
+    </div>
+    <p class="privacy-note"><svg class="ui-icon" aria-hidden="true"><use href="#i-shield"/></svg><span>모의 출원은 연습용이며 실제 출원이나 결제가 이루어지지 않습니다. 실제 기록은 이 브라우저에 저장됩니다. 외부 AI 분석이나 질문을 요청하면 확인한 자료가 Anthropic에 전송되고, 특허 검색에서 온라인 조회를 고르면 검색어가 그 사이트로 전송됩니다. 공용 기기에서는 이용을 피하세요.</span></p>
+  </div>
+</section>
+<section class="page" id="search">
+  <div class="find-header">
+    <h1>국내외 특허 검색</h1>
+    <button class="text-btn" data-goto="global"><svg class="ui-icon" aria-hidden="true"><use href="#i-globe"/></svg>해외 출원 가이드 <svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+  </div>
+  <div class="find-console card">
+    <form id="patentSearch" class="patent-search" autocomplete="off">
+      <select id="findOffice" aria-label="공보 발행국"></select>
+      <select id="findField" aria-label="검색 항목">
+        <option value="all">통합 검색</option><option value="text">기술 키워드</option>
+        <option value="number">문헌번호</option><option value="assignee">출원인</option><option value="inventor">발명자</option>
+      </select>
+      <input id="findQuery" type="search" maxlength="150" aria-label="검색어" placeholder="기술명, 출원인 또는 공개번호" spellcheck="false">
+      <button type="submit" class="cta"><svg class="ui-icon" aria-hidden="true"><use href="#i-search"/></svg>검색</button>
+    </form>
+    <div class="example-row">
+      <span>예시</span>
+      <button data-example="카메라 렌즈">카메라 렌즈</button><button data-example="김치">김치</button><button data-example="배터리">배터리</button>
+      <button data-example="반도체">반도체</button><button data-example="KR20070062844">KR20070062844</button>
+      <button id="findReset">초기화</button>
+    </div>
+    <p class="find-disclosure"><svg class="ui-icon" aria-hidden="true"><use href="#i-shield"/></svg><span>앱에서 먼저 검색합니다. 온라인 조회를 직접 선택할 때만 검색어를 외부에 보냅니다. 미공개 기술의 세부 내용은 입력하지 마세요.</span></p>
+  </div>
+  <div class="find-grid">
+    <div class="find-main">
+      <div class="find-tabs" role="group" aria-label="검색 자료">
+        <button data-collection="local" aria-pressed="true">앱 문헌 <span id="localCount"></span></button>
+        <button data-collection="archive" aria-pressed="false">온라인 공보</button>
+        <button data-collection="saved" aria-pressed="false"><svg class="ui-icon" aria-hidden="true"><use href="#i-bookmark"/></svg>저장한 문헌 <span id="savedCount"></span></button>
+      </div>
+      <div id="quickExternal" class="quick-external"></div>
+      <label id="importFilter" hidden><input type="checkbox" id="onlyImported">불러온 문헌만 보기</label>
+      <div id="findInfo" role="status"></div>
+      <div id="findResults"></div>
+      <div id="findPaging"></div>
+    </div>
+    <aside class="find-aside">
+      <div class="card online-finder">
+        <h2><svg class="ui-icon" aria-hidden="true"><use href="#i-globe"/></svg>최신 문헌까지 검색</h2>
+        <p>검색어와 발행국을 전달해 새 탭에서 엽니다. 최신 공보 포함 여부와 필터를 확인하세요.</p>
+        <div id="outsideLinks"></div>
+        <div class="find-divider"></div>
+        <div class="copy-head"><h3>공식 검색창에서 찾기</h3><button id="copyPatentQuery">검색어 복사</button></div>
+        <p>검색어를 복사한 뒤 각 사이트에 붙여넣으세요.</p>
+        <div id="officialOffices"></div>
+        <div id="copyFeedback" role="status"></div>
+      </div>
+      <div class="card">
+        <h2><svg class="ui-icon" aria-hidden="true"><use href="#i-folder"/></svg>검색 결과 가져오기</h2>
+        <p>Google Patents에서 내려받은 CSV나 공개·등록번호가 있는 한글 CSV를 앱에서 검색하세요.</p>
+        <button class="ghost" id="importDocs">CSV 불러오기</button>
+        <input id="documentFile" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values" hidden>
+        <p class="find-format">제목과 공개·등록 문헌번호가 있는 행을 읽습니다. 최대 8MB, 5,000행입니다.</p>
+        <p id="importState" role="status"></p>
+        <button class="text-btn" id="clearImported" hidden>불러온 목록 비우기</button>
+        <p>파일은 이 탭에서만 읽습니다. 관심 문헌은 저장 버튼으로 이 브라우저에 보관하세요.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+<section id="global" class="page"></section>
+<section id="review" class="page"></section>
+<section id="simulate" class="page">
+  <div class="sim-top">
+    <div><h1>모의 출원</h1><span class="practice-label" id="practiceLabel">체험용</span></div>
+    <button class="ghost" id="practiceReset">다시 시작</button>
+  </div>
+  <p class="sim-intro">실제 제출이나 결제 없이 국내 전자출원을 연습합니다. 입력값은 실제 발명 기록에 저장되지 않습니다.</p>
+  <ol class="sim-steps" aria-label="모의 출원 단계">
+    <li><button data-phase="0"><span>1</span>기본 정보</button></li>
+    <li><button data-phase="1"><span>2</span>서류 준비</button></li>
+    <li><button data-phase="2"><span>3</span>전자출원</button></li>
+    <li><button data-phase="3"><span>4</span>심사·결정</button></li>
+    <li><button data-phase="4"><span>5</span>등록료 납부</button></li>
+    <li><button data-phase="5"><span>6</span>설정등록</button></li>
+  </ol>
+  <div class="sim-layout">
+    <div id="simContent" class="sim-content card"></div>
+    <aside class="bill card" aria-label="예상 비용" id="simBill"></aside>
+  </div>
+  <div class="basis">
+    <details><summary>계산 근거와 실제 출원 시 유의사항</summary>
+      <p>국어로 작성한 일반 전자출원 1건과 동시 심사청구를 가정합니다. 출원과 등록 시 청구항 수, 감면 자격이 같고 연간 감면 한도 이내인 예시입니다. 대리인 보수, 우선심사, 보정·불복 비용과 4년 차 이후 연차료는 합계에서 제외했습니다.</p>
+      <p>개인 감면은 출원인이 발명자 본인인 경우에만 선택하세요. 자격과 증빙, 연도별 건수 한도는 실제 신청 전에 확인해야 합니다. 전자등록증 차감은 2029년 12월 31일까지 적용하는 것으로 계산합니다.</p>
+      <p>심사 결과와 소요 기간은 사건마다 다릅니다. 기한은 토요일·공휴일·연장 등 개별 사정을 반영하지 않은 달력상 날짜입니다. 실제 기한과 금액은 통지서 및 특허로에서 확인하세요.</p>
+      <a href="https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do" target="_blank" rel="noopener noreferrer">특허로 수수료표 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+      <a href="https://www.law.go.kr/법령/특허법" target="_blank" rel="noopener noreferrer">특허법 원문 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+    </details>
+  </div>
+</section>
+
+<!-- 1. 공개 확인 -->
+<section id="disclose" class="page">
+  <div class="card">
+    <h2>이 발명을 남에게 알린 적이 있나요?</h2>
+    <p>블로그, 영상, 판매, 전시회, 공모전, 크라우드 펀딩, 투자 설명회, 논문이 모두 해당합니다.</p>
+    <div class="choice">
+      <label><input type="radio" name="disclosed" value="no" data-key="disclosed"> 없다</label>
+      <label><input type="radio" name="disclosed" value="yes" data-key="disclosed"> 있다</label>
+    </div>
+    <div id="discloseNo" class="note ok" hidden>좋습니다. <b>출원을 마칠 때까지 알리지 마세요.</b> 꼭 보여 줘야 한다면 비밀을 지키겠다는 약속을 글로 받아 두세요.</div>
+    <div id="discloseYes" hidden>
+      <p>알린 날짜와 곳을 <b>빠짐없이</b> 적어 주세요. 빠뜨린 공개는 구제받지 못할 수 있습니다.</p>
+      <div id="pubList"></div>
+      <button class="ghost" id="pubAdd">+ 공개 기록 추가</button>
+      <div id="discloseResult"></div>
+    </div>
+  </div>
+  <div class="card">
+    <label class="check"><input type="checkbox" data-key="overseas"> 해외에도 출원할 생각이 있다</label>
+    <div id="overseasWarn" class="note warn" hidden>국가별로 공개 예외의 범위가 다릅니다. 공개하기 전에 출원 전략을 정하고, 이미 공개했다면 관련 국가의 요건을 확인하세요.
+      <button class="ghost" data-goto="global">해외 출원 기한 확인하기</button>
+    </div>
+  </div>
+  <button class="go" data-goto="diag">다음: 자가 진단</button>
+</section>
+
+<!-- 2. 자가 진단 -->
+<section id="diag" class="page">
+  <button class="text-btn find-jump" data-goto="search"><svg class="ui-icon" aria-hidden="true"><use href="#i-search"/></svg>유사한 국내외 특허부터 찾아보기 <svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+  <div class="card">
+    <h2>출원 전에 살펴볼 점</h2>
+    <p>질문에 답하면 미리 챙길 점을 알려 드립니다. 특허가 된다, 안 된다를 판정하는 것은 아닙니다.</p>
+    <div id="diagList"></div>
+  </div>
+  <div class="card" id="diagResult"></div>
+  <button class="go" data-goto="fee">다음: 비용</button>
+</section>
+
+<!-- 3. 비용 -->
+<section id="fee" class="page">
+  <div class="card">
+    <h2>나라에 내는 돈 계산</h2>
+    <div class="form">
+      <label>종류
+        <select data-key="fee.kind">
+          <option value="patent">특허</option>
+          <option value="utility">실용신안</option>
+        </select>
+      </label>
+      <label>청구항 수
+        <input type="number" min="1" max="100" data-key="fee.claims">
+      </label>
+      <label>감면
+        <select data-key="fee.rate" id="feeRate"></select>
+      </label>
+    </div>
+    <label class="check"><input type="checkbox" data-key="fee.withExam"> 심사청구를 함께 한다</label>
+    <label class="check"><input type="checkbox" data-key="fee.priority"> 우선심사를 신청한다 (빨리 심사받기)</label>
+    <label class="check"><input type="checkbox" data-key="fee.withReg"> 등록될 때 내는 첫 3년분 등록료도 함께 본다</label>
+    <label class="check" id="feeCertOption" hidden><input type="checkbox" data-key="fee.electronicCert"> 전자등록증 수령 신청 (최초 등록료에서 최대 1만 원 차감)</label>
+    <div id="feeHint"></div>
+    <div id="feeResult"></div>
+    <p class="small" id="feeNote"></p>
+    <a class="small" href="https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do" target="_blank" rel="noopener noreferrer">특허로에서 수수료와 감면 요건 확인 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+  </div>
+  <div class="card">
+    <h3>알아 둘 점</h3>
+    <ul>
+      <li>청구항(권리로 갖겠다고 적는 항목)이 늘수록 심사청구료가 오릅니다.</li>
+      <li>감면은 출원서에 사유를 적고 증명 서류를 내야 받습니다. 못 받았다면 낸 날부터 5년 안에 나중에 신청할 수 있습니다.</li>
+      <li>개인 감면과 면제는 <b>발명한 사람과 출원하는 사람이 같을 때만</b> 받을 수 있습니다.</li>
+      <li id="feeLimit"></li>
+      <li>등록결정을 받으면 3개월 안에 첫 3년분 등록료를 한꺼번에 냅니다. 등록증을 전자문서로 받으면 2029년 말까지 1만 원을 깎아 줍니다.</li>
+      <li>4년 차부터 해마다 내는 등록료는 "등록 뒤 관리" 화면에서 해마다 얼마인지 볼 수 있습니다.</li>
+      <li>실제로 낼 금액은 특허로가 알려 주는 금액이 기준입니다.</li>
+    </ul>
+  </div>
+  <button class="go" data-goto="prep">다음: 준비 점검표</button>
+</section>
+
+<!-- 4. 준비 -->
+<section id="prep" class="page">
+  <button class="text-btn find-jump" data-goto="search"><svg class="ui-icon" aria-hidden="true"><use href="#i-search"/></svg>국내외 선행기술 검색 <svg class="ui-icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+  <div class="card">
+    <h2>출원 준비 점검표</h2>
+    <p>위에서부터 차례로 하고, 끝낸 것은 표시하세요. 막히면 특허고객상담센터 <b>1544-8080</b>에 전화하면 화면을 함께 보며 도와줍니다.</p>
+    <div id="prepProgress"></div>
+    <div id="prepList"></div>
+  </div>
+  <button class="go" data-goto="write">다음: 명세서 쓰기</button>
+</section>
+
+<!-- 5. 명세서 쓰기 -->
+<section id="write" class="page">
+  <div class="card">
+    <h2>명세서 쓰기</h2>
+    <p>서류의 항목 순서대로 직접 씁니다. 직접 쓴 글은 그대로 저장됩니다. AI 분석의 고침 제안은 내가 고른 것만 반영되고, 반영하기 전 원고는 따로 남습니다.</p>
+    <div class="btns"><button class="ghost" data-goto="review">AI 분석·오류 수정</button><button class="ghost" data-goto="review" data-review-tab="history">수정 고친 기록</button><button class="ghost" id="rvSaveHere">현재 버전 저장</button></div>
+    <div class="note warn">기본 저장 위치는 이 브라우저입니다. 외부 AI를 이용할 때는 전송 내용을 먼저 확인하세요. 브라우저 기록을 지우면 함께 사라지니, <b>"내 정보·목록"에서 자주 파일로 저장</b>해 두세요.</div>
+    <div class="choice">
+      <label><input type="radio" name="specMode" value="full" data-key="spec.mode"> 정식 명세서</label>
+      <label><input type="radio" name="specMode" value="prov" data-key="spec.mode"> 임시명세서 (날짜부터 잡기)</label>
+    </div>
+    <div id="provNote" hidden>
+      <div class="note warn">
+        <b>임시명세서는 급할 때 날짜부터 잡는 길입니다.</b>
+        <ul>
+          <li>논문이나 연구 기록 같은 자유 형식 문서를 그대로 낼 수 있습니다. 한글(hwp·hwpx), 워드(doc·docx), pdf, 파워포인트(ppt·pptx), 그림(jpg·tif) 파일을 받습니다.</li>
+          <li>적힌 내용만 그 날짜로 보호받습니다. 너무 간단히 쓰면 보호받는 범위가 줄어듭니다.</li>
+          <li>출원일부터 <b>1년 안</b>에 날짜를 이어받는 정식 출원을 하거나, <b>1년 2개월 안</b>에 청구항을 갖춘 정식 명세서로 고쳐야 합니다. 넘기면 출원이 사라집니다.</li>
+          <li>출원한 뒤에는 기한 달력에서 "임시명세서로 냈다"를 꼭 표시하세요.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="specBefore"></div>
+
+  <div class="card">
+    <h3>청구항 <span class="tag">【청구범위】</span></h3>
+    <p class="small">권리로 갖겠다고 적는 항목입니다. 권리는 여기에 적힌 대로만 생깁니다. 가장 넓은 청구항(독립항)에는 꼭 필요한 구성만 적고, 구체적인 구성은 그 아래 청구항(종속항)으로 여러 겹 받쳐 둡니다.</p>
+    <div id="claimList"></div>
+    <button class="ghost" id="claimAdd">+ 청구항 추가</button>
+    <details>
+      <summary>예시와 더 쓸 거리</summary>
+      <p class="example">예시(독립항): 빨대 구멍이 뚫린 뚜껑 본체; 상기 뚜껑 본체에 돌 수 있게 이어진 덮개; 및 상기 덮개의 안쪽에 튀어나와, 상기 덮개를 닫으면 상기 빨대 구멍에 끼워지는 막음 돌기;를 포함하는 것을 특징으로 하는 텀블러 뚜껑.</p>
+      <p class="example">예시(종속항): 제1항에 있어서, 상기 막음 돌기는 실리콘 재질로 이루어진 것을 특징으로 하는 텀블러 뚜껑.</p>
+      <ul>
+        <li>구성마다 "이것이 없어도 핵심 효과가 나는가?"를 물어보았나요?</li>
+        <li>경쟁자가 부품 하나를 바꾸면 피해 갈 수 있지 않나요?</li>
+        <li>"상기"로 가리킨 것은 모두 앞에서 먼저 말했나요?</li>
+        <li>청구항에 쓴 구성이 모두 "구체적인 내용"에 설명되어 있나요?</li>
+      </ul>
+    </details>
+  </div>
+
+  <div id="specAfter"></div>
+  <button class="go" data-goto="check">다음: 점검</button>
+</section>
+
+<!-- 6. 점검 -->
+<section id="check" class="page">
+  <button class="ghost rv-jump" data-goto="review">AI 분석과 수정안 비교</button>
+  <div class="card" id="checkSummary"></div>
+  <div class="card" id="aiBox" hidden>
+    <label class="check"><input type="checkbox" data-key="spec.aiChecked"> 본문의 수치와 실험 결과는 모두 내가 직접 확인했고, 생각으로만 적은 예는 구분해 표시했다</label>
+    <p class="small">인공지능이 지어낸 실험 결과를 실제처럼 적어 특허를 받으면 처벌받을 수 있습니다.</p>
+  </div>
+  <div id="checkList"></div>
+  <div class="card">
+    <div class="rowhead">
+      <h2>더 쓸 거리 질문</h2>
+      <span class="small" id="askCount"></span>
+    </div>
+    <p class="small">쓴 글을 바탕으로 빠진 것이 없는지 묻습니다. 글을 대신 써 주지 않습니다. 더 적을 것이 있으면 "명세서 쓰기"로 돌아가 직접 적고, 살펴본 질문은 표시하세요. 처음 낸 글에 없는 내용은 나중에 넣을 수 없습니다.</p>
+    <div id="askList"></div>
+    <button class="ghost" data-goto="write">명세서 쓰기로 돌아가기</button>
+  </div>
+  <div class="card" id="aiCard">
+    <h2>인공지능에게 질문 받기 <span class="tag soft">선택 기능</span></h2>
+    <p class="small">인공지능이 쓴 글을 읽고 더 알맞은 질문을 합니다. 글을 대신 써 주지는 않습니다. 꺼 두어도 위의 질문은 그대로 쓸 수 있습니다.</p>
+    <label class="check"><input type="checkbox" id="aiOn"> 이 기능을 켠다</label>
+    <div id="aiBody" hidden>
+      <div class="note warn">
+        <b>켜기 전에 알아 두세요.</b>
+        <ul>
+          <li>"질문 받기"를 누르면 명세서에 쓴 글 전체가 미국의 인공지능 회사 Anthropic으로 전송됩니다. 누르기 전에는 아무것도 보내지 않습니다.</li>
+          <li>아직 출원하지 않은 발명 내용이 밖으로 나가는 것입니다. 지식재산처는 이런 경우 주의하라고 안내합니다. 보낸 내용이 학습에 쓰이는지 등 이용 약관은 직접 확인하세요.</li>
+          <li>Anthropic에서 이용 열쇠(API 키)를 직접 발급받아야 하고, 쓸 때마다 요금이 나갑니다.</li>
+          <li>이용 열쇠는 현재 탭의 세션에만 보관하며 백업 파일에는 포함하지 않습니다. 공용 기기에서는 사용하지 마세요.</li>
+          <li>인공지능의 질문도 틀리거나 엉뚱할 수 있습니다. 등록 가능성을 판단해 주지 않습니다.</li>
+        </ul>
+      </div>
+      <div class="form">
+        <label>이용 열쇠 <span class="hint">Anthropic 콘솔(console.anthropic.com)에서 발급받습니다</span>
+          <input type="password" id="aiKey" autocomplete="off" placeholder="sk-ant-...">
+        </label>
+      </div>
+      <div class="btns">
+        <button class="ghost" id="aiAsk">인공지능에게 질문 받기</button>
+        <button class="ghost" id="aiKeyDel">열쇠 지우기</button>
+        <button class="ghost" id="aiClear" hidden>받은 질문 지우기</button>
+      </div>
+      <div id="aiStatus"></div>
+      <div id="aiList"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>이 점검이 하는 일과 하지 않는 일</h3>
+    <ul>
+      <li>정해진 규칙으로 글자를 견주어 봅니다. 빈 항목, 흐릿한 말, 이름과 번호의 어긋남, 청구항끼리의 연결을 찾습니다.</li>
+      <li>발명이 새로운지, 등록될지는 판단하지 않습니다.</li>
+      <li>잘못 짚는 경우도 있습니다. 걸린 곳을 직접 읽고 판단하세요.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>전문가에게 한 번 보여 주기</h3>
+    <p>전문가 검토를 한 번만 받는다면 <b>출원 전</b>이 가장 효과가 큽니다. 출원한 뒤에는 전문가도 처음 명세서에 없는 내용을 넣을 수 없기 때문입니다.</p>
+    <p class="small">소기업·장애인·기초생활 수급자 등은 공익변리사 특허상담센터(02-6006-4300)에서 무료 지원을 받을 수 있습니다. "지원 찾기"에서 확인하세요.</p>
+  </div>
+  <button class="go" data-goto="submit">다음: 내보내기·제출</button>
+</section>
+
+<!-- 7. 내보내기·제출 -->
+<section id="submit" class="page">
+  <div class="card">
+    <h2>쓴 글 내보내기</h2>
+    <p>쓴 글을 서류 순서대로 모아 파일로 받습니다. 내용은 그대로이고 표제만 붙습니다.</p>
+    <div class="btns">
+      <button class="ghost" id="dlDocx">워드 파일로 받기 (.docx)</button>
+      <button class="ghost" id="dlTxt">글 파일로 받기 (.txt)</button>
+    </div>
+    <p class="small">표제 이름(【기술분야】 등)은 특허로 작성기의 항목 이름과 다를 수 있습니다. 작성기의 항목에 맞춰 넣으세요.</p>
+  </div>
+  <div class="card">
+    <h3>항목별로 복사해 붙여 넣기</h3>
+    <p class="small">특허로의 웹 작성이나 명세서작성기에서 같은 이름의 칸에 하나씩 붙여 넣습니다.</p>
+    <div id="copyList"></div>
+  </div>
+  <div class="card">
+    <h3>제출 순서</h3>
+    <ol class="steps">
+      <li>특허로의 웹 작성 또는 명세서작성기를 열고, 위에서 복사한 글을 항목마다 붙여 넣습니다. 도면이 있으면 함께 넣습니다.</li>
+      <li>붙여 넣은 뒤 줄 바꿈과 기호가 깨지지 않았는지 처음부터 끝까지 읽어 봅니다.</li>
+      <li>출원서를 씁니다. <b>감면 사유</b>를 적고, <b>심사청구</b>를 함께 할지 고릅니다. 이미 공개한 적이 있으면 <b>공지예외 주장</b>을 적습니다.</li>
+      <li>제출합니다. 임시명세서라면 준비한 파일을 그대로 붙여 냅니다.</li>
+      <li><b>다음 날까지</b> 수수료를 냅니다.</li>
+      <li>"My특허로 → 제출결과조회"에서 접수를 확인합니다.</li>
+      <li>기한 달력에 출원일을 넣습니다.</li>
+    </ol>
+    <p class="small">막히면 특허고객상담센터 1544-8080에 전화하세요. 화면을 함께 보며 도와줍니다.</p>
+  </div>
+  <button class="go" data-goto="cal">다음: 기한 달력</button>
+</section>
+
+<!-- 8. 기한 달력 -->
+<section id="cal" class="page">
+  <div class="card">
+    <h2>기한 달력</h2>
+    <p>아는 날짜만 넣으면 됩니다. 넣은 만큼 기한이 계산됩니다.</p>
+    <div class="form">
+      <label>처음 공개한 날 <span class="hint">"공개 확인" 화면에서 적었다면 자동으로 들어옵니다</span>
+        <input type="date" id="calDisclose" disabled>
+      </label>
+      <label>출원일
+        <input type="date" data-key="cal.filingDate">
+      </label>
+    </div>
+    <label class="check"><input type="checkbox" data-key="cal.provisional"> 임시명세서로 냈다 (또는 청구범위 없이 냈다)</label>
+    <label class="check"><input type="checkbox" data-key="cal.examRequested"> 심사청구를 이미 했다</label>
+    <details>
+      <summary>통지서나 결정문을 받았다면</summary>
+      <div class="form">
+        <label>거절이유 통지서에 적힌 제출기한 <span class="hint">계산하지 않고 통지서에 적힌 날짜를 그대로 넣습니다</span>
+          <input type="date" data-key="cal.noticeDue">
+        </label>
+        <label>거절결정문을 받은 날
+          <input type="date" data-key="cal.rejectionDate">
+        </label>
+        <label>등록결정문을 받은 날
+          <input type="date" data-key="cal.grantDate">
+        </label>
+        <label>설정등록일 <span class="hint">등록료를 내고 등록된 날</span>
+          <input type="date" data-key="cal.regDate">
+        </label>
+      </div>
+    </details>
+  </div>
+  <div class="card">
+    <div class="rowhead">
+      <h2>내 기한</h2>
+      <button class="ghost" id="icsBtn">달력 파일 내려받기</button>
+    </div>
+    <p class="small">달력 파일을 휴대전화나 컴퓨터 달력에 넣으면 30일 전과 7일 전에 알려 줍니다. 날짜를 고쳤다면 다시 내려받으세요.</p>
+    <div id="calList"></div>
+    <p class="small">날짜는 법령 사본을 바탕으로 한 참고용 계산입니다. 마감 날이 공휴일인 경우 등 세부 사항은 다를 수 있으니, 받은 통지서와 특허로의 안내를 기준으로 삼으세요. 특허로의 "My특허로 → 알림 서비스"도 꼭 신청해 두세요.</p>
+  </div>
+  <button class="go" data-goto="reply">다음: 통지서 대응</button>
+</section>
+
+<!-- 9. 통지서 대응 -->
+<section id="reply" class="page">
+  <div class="card">
+    <h2>거절이유 통지서를 받았다면</h2>
+    <p>거절이유 통지는 끝이 아닙니다. 대부분의 출원이 한 번은 거치는 과정이고, 기한 안에 의견서와 보정서(고친 서류)를 내면 다시 심사받습니다.</p>
+    <div class="form">
+      <label>통지서를 받은 날
+        <input type="date" data-key="reply.received">
+      </label>
+      <label>통지서에 적힌 제출기한 <span class="hint">계산하지 않고 통지서에 적힌 날짜를 그대로 넣습니다</span>
+        <input type="date" data-key="cal.noticeDue">
+      </label>
+    </div>
+    <div id="replyDue"></div>
+  </div>
+
+  <div class="card">
+    <h3>대응 순서</h3>
+    <ol class="steps">
+      <li>통지서에서 <b>제출기한</b>과 <b>거절이유가 붙은 청구항</b>, <b>거절이유가 없다고 한 청구항</b>을 먼저 찾습니다.</li>
+      <li>심사관이 든 문헌을 키프리스에서 찾아 직접 읽습니다.</li>
+      <li>아래 견줌표에 내 청구항의 구성과 문헌의 내용을 나란히 적습니다.</li>
+      <li>고칠 곳을 정합니다. <b>처음 낸 명세서에 있는 내용으로만</b> 고칠 수 있습니다.</li>
+      <li>혼자 정하기 어려우면 제출기한 1개월 전까지 심사관 면담(보정안 리뷰)을 특허로에서 신청합니다.</li>
+      <li>의견서와 보정서를 특허로에서 함께 냅니다.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>통지서에 적힌 거절이유 고르기</h3>
+    <p class="small">통지서에 적힌 조문을 보고 해당하는 것을 모두 고르세요. 조문 번호는 통지서에 적힌 것과 대조하세요.</p>
+    <div id="reasonPick"></div>
+  </div>
+  <div id="reasonInfo"></div>
+  <div class="card flagbox" id="replyFlags" hidden></div>
+
+  <div class="card">
+    <h3>심사관이 든 문헌</h3>
+    <div id="refList"></div>
+    <button class="ghost" id="refAdd">+ 문헌 추가</button>
+  </div>
+
+  <div class="card">
+    <h3>견줌표</h3>
+    <p class="small">내 청구항의 구성마다, 심사관이 문헌의 어디에 있다고 했는지와 내가 보기에 다른 점을 직접 적습니다. 다른 점이 의견서의 바탕이 됩니다.</p>
+    <div id="cmpList"></div>
+    <div class="btns">
+      <button class="ghost" id="cmpLoad">청구항 1의 구성 불러오기</button>
+      <button class="ghost" id="cmpAdd">+ 구성 추가</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>고친 청구항 초안 견주어 보기</h3>
+    <p class="small">고쳐 쓴 청구항을 여기에 적으면, "명세서 쓰기"에 있는 처음 명세서에 없는 낱말이 섞였는지 글자를 견주어 봅니다. 처음 명세서에 없는 내용을 넣는 것은 허용되지 않습니다.</p>
+    <textarea id="amendText" rows="5" aria-label="고친 청구항 초안" placeholder="고쳐 쓴 청구항을 직접 적어 주세요."></textarea>
+    <div id="amendResult"></div>
+  </div>
+
+  <div class="card">
+    <h3>메모와 정리 파일</h3>
+    <textarea id="replyMemo" rows="4" aria-label="메모" placeholder="심사관 면담에서 물어볼 것, 고칠 곳 등을 적어 두세요."></textarea>
+    <div class="btns">
+      <button class="ghost" id="replyDl">정리 파일로 받기 (.txt)</button>
+    </div>
+    <p class="small">심사관 면담이나 전문가 상담에 가져가면 도움이 됩니다. 아직 공개되지 않은 내용이 들어 있을 수 있으니 보관에 주의하세요.</p>
+  </div>
+
+  <div class="card">
+    <h3>거절결정을 받았다면</h3>
+    <p>결정문을 받은 날부터 <b>3개월 안</b>에 재심사 청구, 거절결정 불복심판, 분할출원 가운데 골라야 합니다. 기한 달력에 받은 날을 넣어 두세요.</p>
+    <button class="ghost" data-goto="cal">기한 달력 열기</button>
+  </div>
+  <button class="go" data-goto="keep">다음: 등록 뒤 관리</button>
+</section>
+
+<!-- 10. 등록 뒤 관리 -->
+<section id="keep" class="page">
+  <div class="card">
+    <h2>등록 뒤 관리</h2>
+    <p>등록된 뒤에는 4년 차부터 해마다 등록료(연차료)를 내야 권리가 유지됩니다. 안내서를 받지 못했어도 내지 않으면 권리가 사라집니다.</p>
+    <div class="form">
+      <label>종류
+        <select data-key="cal.kind">
+          <option value="patent">특허</option>
+          <option value="utility">실용신안</option>
+        </select>
+      </label>
+      <label>출원일
+        <input type="date" data-key="cal.filingDate">
+      </label>
+      <label>설정등록일 <span class="hint">등록료를 내고 등록된 날. 등록증에 적혀 있습니다</span>
+        <input type="date" data-key="cal.regDate">
+      </label>
+      <label>출원번호
+        <input type="text" data-key="cal.appNo" placeholder="10-2026-0000000">
+      </label>
+      <label>등록번호
+        <input type="text" data-key="cal.regNo" placeholder="10-0000000">
+      </label>
+      <label>등록된 청구항 수 <span class="hint">비용 계산기의 예상 수와 별개입니다. 실제 등록된 수를 입력하세요.</span>
+        <input type="number" min="1" max="200" data-key="cal.claims">
+      </label>
+    </div>
+    <label class="check"><input type="checkbox" data-key="cal.indiv"> 개인 감면(4년 차부터 50%)을 받는다 <span class="hint">발명한 사람과 권리자가 같은 개인일 때</span></label>
+    <div class="btns">
+      <button class="ghost" id="kiprisBtn">출원번호 복사하고 키프리스 열기</button>
+      <button class="ghost" data-goto="search">국내외 특허 검색</button>
+    </div>
+    <div id="keepHead"></div>
+  </div>
+  <div class="card">
+    <h3>해마다 낼 날짜와 금액</h3>
+    <p class="small">낸 해는 표시하세요. 기한 달력과 달력 파일에도 함께 반영됩니다. 금액은 「특허료 등의 징수규칙」 금액표로 계산한 값이며, 실제로 낼 금액은 특허로가 알려 주는 금액이 기준입니다.</p>
+    <div id="keepList"></div>
+  </div>
+  <div class="card">
+    <h3>알아 둘 점</h3>
+    <ul>
+      <li>낼 금액은 해가 갈수록 오르고 청구항 수에 따라 달라집니다. 특허는 4~6년 차, 7~9년 차, 10~12년 차, 13년 차 이후로 구간이 나뉩니다.</li>
+      <li>개인은 4년 차부터 권리가 끝날 때까지 등록료를 50% 감면받습니다. 낼 때 납부서에 감면 사유를 적어야 합니다.</li>
+      <li>마감을 넘기면 6개월 동안은 웃돈(지난 달마다 3%씩, 많아야 18%)을 붙여 낼 수 있습니다. 그 기간도 넘기면 권리가 사라집니다.</li>
+      <li>권리가 사라진 뒤에도 추가 납부 기간이 끝난 날부터 3개월 안에는 등록료의 2배를 내고 되살려 달라고 신청할 수 있습니다.</li>
+      <li>여러 해 분을 한꺼번에 미리 낼 수도 있습니다(직접 확인 필요).</li>
+      <li>이사하거나 전화번호가 바뀌면 특허로에서 바로 고쳐야 안내를 받을 수 있습니다. "My특허로 → 알림 서비스"도 신청해 두세요.</li>
+      <li>더는 쓰지 않는 권리라면 등록료를 내지 않고 끝내는 것도 선택입니다. 해마다 유지할 값어치가 있는지 따져 보세요.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>달력에 넣어 두기</h3>
+    <p class="small">기한 달력의 "달력 파일 내려받기"를 누르면 앞으로 낼 모든 해의 마감이 함께 들어갑니다.</p>
+    <button class="ghost" data-goto="cal">기한 달력 열기</button>
+  </div>
+  <button class="go" data-goto="money">다음: 낸 돈 기록</button>
+</section>
+
+<!-- 낸 돈 기록 -->
+<section id="money" class="page">
+  <div class="card">
+    <h2>낸 돈 기록</h2>
+    <p>이 건에 실제로 낸 수수료와 비용을 적어 두세요. 감면을 제대로 받았는지 확인하고, 해마다 얼마가 드는지 한눈에 볼 수 있습니다. 기록은 이 브라우저에만 저장되며 전체 저장 파일에 함께 들어갑니다.</p>
+    <div class="form pay-form">
+      <label>낸 날
+        <input type="date" id="payDate">
+      </label>
+      <label>항목
+        <select id="payKind"></select>
+      </label>
+      <label>금액(원)
+        <input type="text" id="payAmount" inputmode="numeric" placeholder="예: 46,000" autocomplete="off">
+      </label>
+      <label>메모 (선택)
+        <input type="text" id="payMemo" maxlength="200" autocomplete="off" placeholder="예: 납부자번호">
+      </label>
+    </div>
+    <p class="small" id="payHint"></p>
+    <div class="btns">
+      <button class="pay-add" id="payAdd">기록 추가</button>
+      <button class="ghost" id="payFill" hidden>계산기 예상액 넣기</button>
+      <button class="ghost" id="payCsv">표 파일로 받기 (엑셀)</button>
+    </div>
+  </div>
+  <div class="card">
+    <div class="pay-sum" id="paySum"></div>
+    <div id="payList"></div>
+  </div>
+  <div class="card pay-by" id="payBy"></div>
+  <div class="card">
+    <h3>비용 계산기 예상과 견주기</h3>
+    <p class="small">비용 계산기에 넣은 감면율·청구항 수로 계산한 예상액과 실제로 낸 돈을 나란히 봅니다. 실제 금액은 특허로의 납부 화면과 영수증이 기준입니다.</p>
+    <div id="payCompare"></div>
+    <button class="ghost" data-goto="fee">비용 계산기 열기</button>
+  </div>
+  <div class="card" id="payAll"></div>
+</section>
+
+<!-- 전문가 찾기 -->
+<section id="pro" class="page">
+  <div class="card">
+    <h2>전문가 도움이 필요할 때</h2>
+    <p>혼자 하다가도 아래와 같은 때에는 변리사의 도움을 받는 편이 안전합니다. 한 번만 받는다면 출원 전 명세서 검토가 가장 효과가 큽니다.</p>
+    <ul id="proWhen"></ul>
+    <p class="small">이 앱은 특정 전문가를 소개하거나 추천하지 않으며, 소개의 대가를 받지 않습니다.</p>
+  </div>
+  <div class="card">
+    <h3>어디서 찾나</h3>
+    <ul>
+      <li><b>대한변리사회</b> 누리집에서 등록된 변리사를 찾아볼 수 있습니다. <a href="https://www.kpaa.or.kr" target="_blank" rel="noopener">www.kpaa.or.kr</a></li>
+      <li><b>공익변리사 특허상담센터</b> 02-6006-4300. 소기업·장애인·기초생활 수급자 등은 무료 지원 대상일 수 있습니다.</li>
+      <li><b>지역지식재산센터</b> 1661-1900. 사는 곳 가까이에서 상담받을 수 있습니다.</li>
+    </ul>
+    <button class="ghost" data-goto="support">나에게 맞는 공공 지원 찾기</button>
+  </div>
+  <div class="card">
+    <h3>견적을 받을 때 꼭 물어볼 것</h3>
+    <p class="small">사무소마다 값의 차이가 큽니다. 무엇이 들어 있는 값인지 물어봐야 견줄 수 있습니다.</p>
+    <ul id="proAsks"></ul>
+  </div>
+  <div class="card">
+    <h3>견적 견줌표</h3>
+    <p class="small">받은 견적을 적어 두면 예상 총액을 나란히 보여 줍니다.</p>
+    <div id="quoteList"></div>
+    <button class="ghost" id="quoteAdd">+ 견적 추가</button>
+    <div id="quoteSum"></div>
+  </div>
+</section>
+
+<!-- 발명 기록 -->
+<section id="notes" class="page">
+  <div class="card">
+    <h2>발명 기록</h2>
+    <div class="btns"><button class="ghost" data-goto="review" data-review-tab="docs">발명 자료함</button><button class="ghost" data-goto="review" data-review-tab="history">분석·수정 고친 기록</button></div>
+    <p>내가 이 발명에 어떻게 기여했는지 날짜와 함께 남겨 둡니다. 심사관이 발명자를 확인하려고 연구 기록을 요구할 때, 특히 인공지능의 도움을 받았을 때 쓸모가 있습니다.</p>
+    <div class="form">
+      <label>날짜 <input type="date" id="noteDate"></label>
+      <label>종류 <select id="noteKind"></select></label>
+    </div>
+    <textarea id="noteText" rows="4" aria-label="기록 내용" placeholder="예: 막음 돌기의 재료를 실리콘으로 정함. 딱딱한 재료는 구멍에 꼭 맞지 않아 새는 것을 직접 확인했기 때문."></textarea>
+    <div class="btns">
+      <button class="ghost" id="noteAdd">기록 추가</button>
+      <button class="ghost" id="noteDl">기록 파일로 받기 (.txt)</button>
+    </div>
+    <p class="small" id="noteAuto"></p>
+  </div>
+  <div class="card">
+    <h3>남긴 기록</h3>
+    <div id="noteList"></div>
+  </div>
+</section>
+
+<!-- 지원 찾기 -->
+<section id="support" class="page">
+  <div class="card">
+    <h2>나에게 맞는 공공 지원</h2>
+    <div class="form">
+      <label>만 나이
+        <input type="number" min="0" max="120" data-key="sup.age">
+      </label>
+    </div>
+    <label class="check"><input type="checkbox" data-key="sup.founder"> 창업을 준비하고 있다 (예비창업자)</label>
+    <label class="check"><input type="checkbox" data-key="sup.vulnerable"> 등록 장애인, 의료급여 수급자, 국가유공자와 그 가족, 초·중·고 재학생, 복무 중인 사병 등에 해당한다</label>
+    <label class="check"><input type="checkbox" data-key="sup.smallBiz"> 소기업을 운영한다</label>
+    <label class="check"><input type="checkbox" data-key="sup.gotNotice"> 거절이유 통지서를 받았다</label>
+  </div>
+  <div id="supList"></div>
+</section>
+
+<!-- 소식·알림 -->
+<section id="news" class="page">
+  <div class="card">
+    <h2>내 알림</h2>
+    <p class="small">모든 건에서 30일 안에 다가오는 기한과 지난 기한, 저장 상태를 모아 보여 줍니다. 할 일을 끝내면 알림이 사라집니다.</p>
+    <div id="newsAlerts"></div>
+  </div>
+  <div class="card">
+    <div class="rowhead">
+      <h2>제도 소식</h2>
+      <button class="ghost" id="newsReadAll">모두 읽음으로 표시</button>
+    </div>
+    <p class="small" id="newsChecked"></p>
+    <div id="newsList"></div>
+  </div>
+  <div class="card">
+    <h2>새 공지는 여기서 확인하세요</h2>
+    <p class="small">이 앱은 공지를 자동으로 받아 오지 못합니다. 출원하거나 돈을 내기 전에는 공식 누리집의 공지를 한 번 확인하세요.</p>
+    <div id="newsLinks"></div>
+  </div>
+</section>
+
+<!-- 내 정보·목록 -->
+<section id="me" class="page">
+  <div class="card">
+    <h2>내 정보</h2>
+    <p class="small">한 번 적어 두면 모든 건의 비용 계산과 지원 찾기에 쓰입니다. 이 기기의 브라우저에만 저장됩니다.</p>
+    <div class="form">
+      <label>이름
+        <input type="text" id="meName" autocomplete="off">
+      </label>
+      <label>특허고객번호 <span class="hint">받은 뒤에 적어 두면 찾기 쉽습니다</span>
+        <input type="text" id="meCust" autocomplete="off" placeholder="4-0000-000000-0">
+      </label>
+      <label>태어난 날 <span class="hint">나이에 따라 감면율이 달라집니다</span>
+        <input type="date" id="meBirth">
+      </label>
+    </div>
+    <label class="check"><input type="checkbox" id="meSelf"> 발명한 사람 본인이 개인으로 출원한다 <span class="hint">개인 감면과 면제는 이 경우에만 받습니다</span></label>
+    <label class="check"><input type="checkbox" id="meVul"> 등록 장애인, 의료급여 수급자, 국가유공자와 그 가족, 초·중·고 재학생, 복무 중인 사병 등에 해당한다</label>
+    <label class="check"><input type="checkbox" id="meFounder"> 창업을 준비하고 있다 (예비창업자)</label>
+    <label class="check"><input type="checkbox" id="meBiz"> 소기업을 운영한다</label>
+    <div id="meSummary"></div>
+    <div class="btns">
+      <button class="ghost" id="meApply">지금 연 건에 내 정보 적용</button>
+    </div>
+    <p class="small">새로 만드는 건에는 내 정보가 자동으로 들어갑니다. 이미 있는 건은 위 단추로 맞춥니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>기록 목록</h2>
+    <p class="small">모든 건의 단계와 가장 가까운 기한을 한눈에 봅니다.</p>
+    <div id="meCases"></div>
+  </div>
+
+  <div class="card">
+    <h2>전체 저장</h2>
+    <p>모든 건과 내 정보를 파일 하나로 저장하고, 그 파일에서 다시 불러옵니다. 기기를 바꾸거나 브라우저 기록을 지우기 전에 꼭 저장하세요.</p>
+    <div id="backupInfo"></div>
+    <div class="btns">
+      <button class="ghost" id="allBackup">전체 저장</button>
+      <button class="ghost" id="allRestore">파일에서 불러오기</button>
+    </div>
+    <p class="small">저장한 파일에는 아직 출원하지 않은 발명 내용과 내 정보가 들어 있습니다. 남이 볼 수 있는 곳에 두거나 보내지 마세요. 인공지능 이용 열쇠는 파일에 들어가지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>건 추가·이름 바꾸기·지우기</h2>
+    <p class="small">발명이 여러 개라면 건마다 따로 적고 관리합니다. 넓은 화면에서는 맨 위의 건 고르는 칸에서도 바꿀 수 있습니다. 지금 어느 건을 보고 있는지는 각 화면 맨 위의 경로 줄에 나옵니다.</p>
+    <div id="caseList"></div>
+    <div class="btns">
+      <button class="ghost" id="caseAdd">+ 새 건 추가</button>
+      <button class="ghost danger" id="caseDel">지금 연 건 지우기</button>
+    </div>
+  </div>
+  <div class="card">
+    <h2>지금 연 건만 저장</h2>
+    <p>지금 연 건 하나의 글과 날짜를 파일로 저장하거나, 저장해 둔 파일에서 다시 불러옵니다. 모든 건과 내 정보를 한꺼번에 저장하려면 위의 전체 저장을 쓰세요.</p>
+    <div class="btns">
+      <button class="ghost" id="backupBtn">파일로 저장</button>
+      <button class="ghost" id="restoreBtn">파일에서 불러오기</button>
+      <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+    </div>
+    <p class="small">저장한 파일에는 아직 출원하지 않은 발명 내용이 들어 있습니다. 남이 볼 수 있는 곳에 두거나 보내지 마세요.</p>
+    <button class="ghost danger" id="resetBtn">지금 연 건의 기록 모두 지우기</button>
+  </div>
+</section>
+
+<!-- 관련 사이트·앱 -->
+<section id="links" class="page">
+  <div class="btns"><button class="ghost" data-goto="search">국내외 특허 검색</button><button class="ghost" data-goto="global">해외 출원 가이드</button></div>
+  <div class="card related">
+    <h2>특허 관련 사이트와 앱</h2>
+    <p class="small">공식 서비스와 민간 서비스를 구분해 보세요. 외부 사이트에는 입력한 정보가 자동으로 전달되지 않습니다.</p>
+    <a class="related-link" href="https://www.patent.go.kr/smart/portal/Main.do" target="_blank" rel="noopener noreferrer"><b>특허로 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>정부 · 전자출원과 납부</small><span>실제 서류를 제출하고 접수 결과, 수수료 납부 내역과 등록 상태를 확인합니다.</span></a>
+    <a class="related-link" href="https://www.kipris.or.kr/" target="_blank" rel="noopener noreferrer"><b>KIPRIS 키프리스 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>정부 · 선행기술 조사</small><span>발명 명칭과 기술 키워드로 국내외 공개 특허를 검색합니다.</span></a>
+    <a class="related-link" href="https://patents.google.com/" target="_blank" rel="noopener noreferrer"><b>Google Patents <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>세계 · 통합 검색</small><span>키워드와 국가, 출원인을 조합해 검색하고 결과를 CSV로 내려받을 수 있습니다.</span></a>
+    <a class="related-link" href="https://worldwide.espacenet.com/" target="_blank" rel="noopener noreferrer"><b>Espacenet <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>유럽특허청 · 세계 특허</small><span>같은 발명이 여러 국가에 출원된 기록과 인용문헌, 법적 사건 기록을 확인합니다.</span></a>
+    <a class="related-link" href="https://patentscope.wipo.int/search/en/search.jsf" target="_blank" rel="noopener noreferrer"><b>PATENTSCOPE <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>WIPO · 국제공개</small><span>PCT 국제공개 문헌을 조회하고 여러 언어의 검색어로 범위를 넓힙니다.</span></a>
+    <a class="related-link" href="https://ppubs.uspto.gov/basic/" target="_blank" rel="noopener noreferrer"><b>Patent Public Search <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>미국 특허상표청 · 공보 검색</small><span>미국 공개출원과 등록특허의 번호, 발명자, 기술 키워드를 확인합니다.</span></a>
+    <a class="related-link" href="https://www.j-platpat.inpit.go.jp/p0000" target="_blank" rel="noopener noreferrer"><b>J-PlatPat <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>일본 · 특허와 실용신안</small><span>일본 공보와 심사 경과를 조회할 수 있습니다.</span></a>
+    <a class="related-link" href="https://www.coworkcity.co.kr/patent" target="_blank" rel="noopener noreferrer"><b>코워크시티 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>민간 · 변리사 의뢰</small><span>발명 설명을 전달하고 명세서 초안을 검토한 뒤 서명하는 과정을 안내합니다.</span></a>
+    <a class="related-link" href="https://patentwith.com/patent-application" target="_blank" rel="noopener noreferrer"><b>패튼위드 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>민간 · 비용 비교</small><span>출원 유형에 따른 대리인 비용과 별도 관납료를 비교할 수 있습니다.</span></a>
+    <a class="related-link" href="https://apps.apple.com/kr/app/특허-몬스터/id1668660596" target="_blank" rel="noopener noreferrer"><b>특허 몬스터 <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>iPhone 앱 · 검색·저장</small><span>관심 있는 특허를 검색하고 저장할 수 있습니다.</span></a>
+    <a class="related-link" href="https://www.uspto.gov/patents/apply/patent-center" target="_blank" rel="noopener noreferrer"><b>USPTO Patent Center <svg class="ui-icon" aria-hidden="true"><use href="#i-external"/></svg></b><small>미국 · 모의 출원</small><span>미국의 전자출원을 연습할 수 있는 연습 모드(Training Mode)를 안내합니다. 국내 출원과 절차가 다릅니다.</span></a>
+    <p class="small">민간 서비스는 공개된 기능을 기준으로 정리했습니다. 미공개 발명은 제출 전에 보안 정책과 이용 조건을 확인하세요.</p>
+  </div>
+  <div class="card">
+    <h2>공식 자료</h2>
+    <div id="linkList"></div>
+  </div>
+  <div class="card">
+    <h3>전화</h3>
+    <ul>
+      <li>특허고객상담센터 <b>1544-8080</b> (평일 9~18시)</li>
+      <li>수수료 감면 문의 <b>042-481-8756</b></li>
+      <li>공익변리사 특허상담센터 <b>02-6006-4300</b></li>
+      <li>지역지식재산센터 <b>1661-1900</b></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <p id="footNote"></p>
+  <p>쓴 기록은 지금 쓰는 이 기기·브라우저 안에만 저장됩니다. 다른 기기나 브라우저로 옮기려면 "내 정보·목록"의 <b>전체 저장</b> 파일을 내려받아 그곳에서 불러오세요.</p>
+  <p><button class="ghost" id="shareBtn2">이 앱 주소 공유하기</button></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="logic.js"></script>
+<script src="spec-data.js"></script>
+<script src="checks.js"></script>
+<script src="export.js"></script>
+<script src="spec.js"></script>
+<script src="reply-data.js"></script>
+<script src="reply.js"></script>
+<script src="manage.js"></script>
+<script src="ai.js"></script>
+<script src="me.js"></script>
+<script src="news-data.js"></script>
+<script src="news.js"></script>
+<script src="progress.js"></script>
+<script src="money.js"></script>
+<script src="practice.js"></script>
+<script src="global-guide.js"></script>
+<script src="patent-samples.js"></script>
+<script src="patent-import.js"></script>
+<script src="patent-search.js"></script>
+<script src="review-engine.js"></script>
+<script src="review-import.js"></script>
+<script src="review-pdf.js"></script>
+<script src="review-core.js"></script>
+<script src="review-ai.js"></script>
+<script src="review-ui.js"></script>
+<script src="app.js"></script>
+<script src="share.js"></script>
+</body>
+</html>

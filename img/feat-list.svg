@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="">
+  <!-- 서류철 여러 개: 여러 건을 한눈에 -->
+  <rect width="200" height="140" rx="12" fill="#e4edf8"/>
+  <g transform="translate(34 26)">
+    <rect x="14" y="-8" width="118" height="84" rx="8" fill="#9db3d1"/>
+    <rect x="7" y="0" width="118" height="84" rx="8" fill="#6e8fbb"/>
+    <path d="M0 16a8 8 0 0 1 8-8h34l10 10h58a8 8 0 0 1 8 8v58a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z" fill="#1d4f91"/>
+    <rect x="12" y="34" width="94" height="14" rx="4" fill="#fff" opacity=".95"/>
+    <rect x="12" y="54" width="94" height="14" rx="4" fill="#fff" opacity=".75"/>
+    <rect x="12" y="74" width="94" height="10" rx="4" fill="#fff" opacity=".5"/>
+    <circle cx="22" cy="41" r="4" fill="#3f9457"/><rect x="32" y="38.5" width="48" height="5" rx="2.5" fill="#9db3d1"/>
+    <circle cx="22" cy="61" r="4" fill="#d9a441"/><rect x="32" y="58.5" width="60" height="5" rx="2.5" fill="#9db3d1"/>
+  </g>
+</svg>

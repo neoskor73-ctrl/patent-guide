@@ -1,0 +1,192 @@
+/* 선행기술 검색은 모의 출원과 실제 발명 기록에 접근하지 않는다. */
+@media(min-width:1081px) {
+  .topbar{gap:clamp(16px,2.2vw,40px)}
+  .nav{gap:clamp(14px,1.64vw,25px)}
+  .nav>button,.nav .grp-btn{font-size:15px}
+  .util{gap:9px}
+}
+@media(min-width:1081px) and (max-width:1190px) {
+  .topbar{gap:17px}
+  .nav{gap:15px}
+  .casepick select{width:143px;padding:8px 25px 8px 32px}
+  .casepick .ui-icon{left:9px}
+  .casepick:after{right:11px}
+  .nav>button,.nav .grp-btn{font-size:14px}
+}
+.finder-band{background:white;border-bottom:1px solid var(--line)}
+.finder-strip,.finder-quick,.find-header,.patent-search,.example-row,.find-tabs,.doc-top,.doc-foot,.find-summary,.remote-call,.copy-head,#findPaging,.find-aside h2{display:flex;align-items:center}
+.finder-strip{min-height:103px;gap:34px}
+.finder-strip h2{margin:0;white-space:nowrap;letter-spacing:-.05em;font-size:22px}
+.finder-strip .text-btn,.find-header .text-btn{color:var(--accent);white-space:nowrap;gap:7px}
+.finder-quick{flex:1;gap:0;border:1px solid #cbd8eb;border-radius:13px;min-width:0;background:#f8faff;padding:4px}
+.finder-quick:focus-within{box-shadow:0 0 0 3px #e7f0ff;border-color:#86aafa}
+.finder-quick select,.finder-quick input,.patent-search input,.patent-search select{margin:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;line-height:1.45;border:0;width:100%;min-width:0}
+.finder-quick select{width:130px;padding:2px 8px;flex:none;font-size:15px;font-weight:600}
+.finder-quick input{flex:1;border-left:1px solid #d7e0ef;margin-left:12px;padding:2px 16px;border-radius:0;outline:none}
+.finder-quick input::placeholder,.patent-search input::placeholder{font-size:15px;color:#74839a}
+.finder-quick button{display:flex;align-items:center;justify-content:center;gap:7px;border:none;background:var(--accent);border-radius:10px;color:#fff;min-height:44px;font-weight:650;padding:0 23px}
+.finder-quick button:hover{background:#164fc5}
+.finder-band+.guide-block{padding-top:34px}
+.find-jump{margin:0 0 16px auto;color:var(--accent)}
+#search{max-width:1130px;padding-top:34px}
+.find-header{justify-content:space-between;gap:10px;margin-bottom:21px}
+.find-header h1{margin:0;font-size:32px;letter-spacing:-.05em}
+.find-console.card{padding:23px 25px;margin-bottom:24px}
+.patent-search{gap:10px}
+.patent-search input,.patent-search select{height:49px;border:1px solid #cbd6e6;border-radius:10px;padding:10px 14px}
+.patent-search select{flex:0 0 150px;font-weight:600}
+.patent-search #findField{flex-basis:135px}
+.patent-search input{background:#f8faff}
+.patent-search .cta{height:49px;font-size:16px;gap:8px;min-width:115px;box-shadow:none}
+.example-row{gap:6px;flex-wrap:wrap;margin:14px 0;font-size:14px;color:var(--mute)}
+.example-row>span{margin-right:4px}
+.example-row button,.copy-head button,.doc-foot button,.save-doc,.find-tabs button,#findPaging button{border:0;background:none;color:var(--accent);font-size:14px;font-weight:550;padding:0}
+.example-row button{border-radius:20px;background:#f1f5fb;color:#3d546d;padding:4px 12px}
+.example-row button:hover,.save-doc:hover{background:var(--accent-soft);color:var(--accent)}
+.example-row #findReset{margin-left:auto;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.find-disclosure{display:flex;align-items:flex-start;gap:7px;font-size:14px;color:#607087}
+.find-disclosure svg{margin-top:3px}
+.find-grid{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:24px;align-items:start}
+.find-main,.find-aside{min-width:0}
+.find-aside .card{padding:21px}
+.find-aside h2{gap:9px;font-size:19px}
+.find-aside h2 svg{color:var(--accent)}
+.find-aside p,#findInfo p,.doc-meta{font-size:14px;color:var(--mute);line-height:1.6;margin:7px 0 11px}
+.find-aside a,#findInfo a,.doc-card a,.empty-find a{text-decoration:none}
+#outsideLinks a,#officialOffices a{display:flex;align-items:center;justify-content:space-between;font-weight:600;color:#205ac5;font-size:15px}
+#outsideLinks a{margin-top:9px;padding:9px 13px;background:#f0f5ff;border:1px solid #deebff;border-radius:10px}
+#outsideLinks a:hover{background:#e3edff}
+.find-aside a svg,.doc-card a svg,.empty-find a svg{width:15px;height:15px;vertical-align:-2px}
+.find-divider{border-top:1px solid #e0e7f2;margin:19px 0}
+.copy-head{justify-content:space-between;gap:7px}
+.copy-head h3{font-size:16px;margin:0}
+.copy-head button:disabled{color:#8691a2}
+#officialOffices a{font-size:14px;padding:7px 0;color:#344b6c}
+#officialOffices a:hover,.doc-card a:hover,.doc-foot button:hover,.copy-head button:not(:disabled):hover,.empty-find a:hover{text-decoration:underline;text-underline-offset:3px}
+#importDocs{width:100%;font-weight:650;color:var(--accent)}
+#copyFeedback,#importState:not(:empty),.doc-foot span{font-size:13px;color:#166040}
+#clearImported{font-size:14px;color:var(--accent)}
+.find-tabs{gap:25px;border-bottom:1px solid #d5deeb}
+.find-tabs button{position:relative;padding:9px 1px 14px;font-size:16px;color:var(--mute);font-weight:650}
+.find-tabs button span{font-size:14px;font-weight:550;margin-left:3px}
+.find-tabs .ui-icon{width:18px;height:18px;vertical-align:-3px;margin-right:5px}
+.find-tabs button[aria-pressed=true]{color:var(--accent)}
+.find-tabs button[aria-pressed=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;background:currentColor;border-radius:2px;height:3px}
+#findInfo{scroll-margin-top:102px;margin:20px 0 16px}
+.find-summary{gap:10px;flex-wrap:wrap;line-height:1.45}
+.find-summary b{font-size:19px;letter-spacing:-.04em}
+.find-summary span{font-size:14px;color:var(--mute)}
+.remote-call{justify-content:flex-start;gap:8px;font-size:15px;color:#1555bc;font-weight:650;text-align:left;border:1px solid #d3e3fb;background:#eaf3ff;border-radius:11px;width:100%;padding:12px 14px}
+.remote-call span{font-size:13px;color:#47628a;font-weight:450}
+.remote-call svg:last-child{margin-left:auto}
+.remote-call:hover{border-color:#7eaeff}
+.doc-card,.empty-find{background:white;border:1px solid #dfe6f1;border-radius:15px;padding:18px 22px;margin-bottom:12px}
+.doc-top{gap:11px;font-size:13px;color:#61718a;flex-wrap:wrap;line-height:1.45}
+.doc-top b{color:#364962;font-size:14px;font-variant-numeric:tabular-nums}
+.office-code{background:#e8f1ff;color:#1354c5;border-radius:6px;padding:3px 8px;font:700 13px/1.45 Arial,sans-serif}
+.origin{padding-left:11px;border-left:1px solid var(--line)}
+.save-doc{display:inline-flex;align-items:center;margin-left:auto;gap:4px;color:#5c6980;padding:5px 8px;border-radius:7px}
+.save-doc[aria-pressed=true]{color:var(--accent);background:var(--accent-soft)}
+.save-doc[aria-pressed=true] svg{fill:currentColor}
+.doc-card h3{font-size:19px;letter-spacing:-.035em;line-height:1.45;margin:10px 0 7px}
+.doc-card h3 a{color:#162d50}
+.doc-card h3 svg{color:#8394ab}
+.doc-card .doc-meta{margin:6px 0 8px;overflow-wrap:anywhere}
+.doc-card summary{font-size:14px;color:#374f71}
+.doc-card details p{font-size:15px;line-height:1.55;color:#41536a;letter-spacing:normal}
+.doc-foot{gap:16px;margin-top:12px;flex-wrap:wrap;font-size:14px}
+.doc-foot button{color:#456082}
+.empty-find{text-align:center;padding:32px 12px;font-size:15px}
+.empty-find>svg{display:block;margin:0 auto 12px;width:30px;height:30px;color:#6382ad}
+.empty-find b{font-size:18px}
+.empty-find p{font-size:14px;color:var(--mute);margin:8px auto 12px}
+.find-hint,#findStorageError{border-radius:10px;background:var(--warn-soft);color:var(--warn);padding:12px 15px;font-size:14px}
+#findPaging{justify-content:center;gap:16px;margin:18px auto;font-size:14px}
+#findPaging button{padding:7px 15px;border:1px solid var(--line);background:white;border-radius:9px}
+#findPaging button:disabled{color:#8392a8}
+@media(max-width:960px){
+  .finder-strip{gap:16px}
+  .finder-strip h2{font-size:18px}
+  .finder-quick button{padding:0 14px}
+  .finder-quick select{width:117px}
+  .find-grid{grid-template-columns:minmax(0,1fr) 260px;gap:15px}
+  .find-aside .card{padding:16px}
+  .find-tabs{gap:15px}
+  .find-tabs button{font-size:15px}
+  .patent-search select,.patent-search #findField{flex-basis:125px}
+  .remote-call span{display:none}
+}
+@media(max-width:810px){
+  .finder-strip{display:grid;grid-template-columns:1fr auto;gap:10px;padding:21px 0 23px}
+  .finder-quick{grid-column:1/-1;grid-row:2}
+  .finder-strip .text-btn{font-size:14px}
+  .find-grid{display:flex;flex-direction:column;align-items:stretch}
+  .find-aside{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  .find-aside .card{margin:0}
+  .find-console.card{padding:16px}
+  .patent-search{display:grid;grid-template-columns:1fr 1fr auto;gap:8px}
+  .patent-search select:first-child{grid-column:1}
+  .patent-search select:nth-child(2){grid-column:2/-1}
+  .patent-search input{grid-column:1/3}
+  .find-main{width:100%}
+}
+@media(max-width:600px){
+  #search{padding-top:20px}
+  .find-header h1{font-size:23px}
+  .find-header .text-btn,.finder-strip .text-btn{font-size:13px;gap:3px}
+  .find-header .text-btn svg:first-child{display:none}
+  .finder-quick select{font-size:13px;width:88px;padding:4px}
+  .finder-quick input{padding:0 6px;margin-left:6px}
+  .finder-quick input::placeholder{font-size:13px}
+  .finder-quick button{min-height:41px;padding:0 12px}
+  .finder-quick button span{display:none}
+  .finder-band+.guide-block{padding-top:24px}
+  .patent-search input,.patent-search select,.patent-search .cta{height:43px;padding:8px 10px}
+  .patent-search .cta{min-width:68px;font-size:14px;gap:3px}
+  .patent-search input::placeholder{font-size:13px}
+  .example-row{gap:5px;margin:11px 0}
+  .example-row button{font-size:13px;padding:4px 9px}
+  .example-row>span{display:none}
+  .find-disclosure{font-size:13px}
+  .find-console.card{margin-bottom:10px}
+  .find-tabs{gap:14px;justify-content:space-between}
+  .find-tabs button{font-size:14px}
+  .find-tabs button span{font-size:12px;margin:0}
+  .find-tabs .ui-icon{display:none}
+  .find-aside{grid-template-columns:1fr}
+  .doc-card{padding:14px 15px}
+  .doc-top{gap:6px}
+  .doc-top .origin,.save-doc span{display:none}
+  .doc-top b{font-size:13px}
+  .save-doc{padding:5px}
+  .save-doc svg{width:19px;height:19px}
+  .doc-card h3{font-size:17px}
+  .doc-foot{gap:10px;font-size:13px}
+  .doc-foot button{font-size:13px}
+}
+@media(max-width:375px){
+  .find-tabs{gap:4px}
+  .find-tabs button{font-size:13px}
+  .find-header h1{font-size:21px}
+  .find-header .text-btn{white-space:normal}
+  .patent-search button svg{display:none}
+  .find-header .text-btn svg{display:none}
+}
+.quick-external{display:none}
+.patent-search .cta{flex-shrink:0}
+#importFilter:not([hidden]){display:flex;align-items:center;gap:8px;margin-top:16px;color:#2755a7;font-weight:600;font-size:14px;cursor:pointer}
+#onlyImported{width:17px;height:17px;margin:0;accent-color:var(--accent)}
+.find-aside p.find-format{font-size:13px;color:#62718a}
+@media(max-width:810px){
+  .quick-external{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 0 0;font-size:13px}
+  .quick-external a{text-decoration:none;font-weight:600}
+  .quick-external .ui-icon{width:13px;height:13px}
+  .quick-external b{color:#455871}
+  .find-tabs{gap:6px}
+  .find-tabs button{font-size:14px}
+}
+@media(max-width:370px){
+  .find-tabs button{font-size:12px}
+  .quick-external{gap:6px;font-size:12px}
+  .finder-quick input::placeholder{font-size:12px}
+}

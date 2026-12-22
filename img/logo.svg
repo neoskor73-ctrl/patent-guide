@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="혼자 특허 길잡이">
+  <!-- 금빛 도장 테두리 안에 전구: 발명과 등록을 뜻한다 -->
+  <circle cx="24" cy="24" r="22" fill="#12284a"/>
+  <circle cx="24" cy="24" r="19.5" fill="none" stroke="#d9a441" stroke-width="1.6"/>
+  <circle cx="24" cy="24" r="16.2" fill="none" stroke="#d9a441" stroke-width=".8" stroke-dasharray="1.4 2"/>
+  <path d="M24 11.5a8.3 8.3 0 0 0-4.9 15c.9.7 1.4 1.5 1.4 2.6v.9h7v-.9c0-1.1.5-1.9 1.4-2.6a8.3 8.3 0 0 0-4.9-15z" fill="#f6d27a"/>
+  <path d="M22.3 26.5v-4.2l-1.7-2.1M25.7 26.5v-4.2l1.7-2.1" fill="none" stroke="#12284a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20.5" y="31" width="7" height="2" rx="1" fill="#d9a441"/>
+  <rect x="21.4" y="34" width="5.2" height="1.8" rx=".9" fill="#d9a441"/>
+</svg>
